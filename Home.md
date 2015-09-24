@@ -8,3 +8,7 @@ In this __performance-testing__ project we will try to analyse how well the Dock
  * [On the delay added by Docker in networking](http://stackoverflow.com/questions/21889053/what-is-the-runtime-performance-cost-of-a-docker-container)
  * [Browser benchmarking which could be used as reference](http://www.xataka.com/aplicaciones/asi-esta-la-lucha-por-ser-el-navegador-mas-rapido-y-ligero-en-tu-escritorio)
  * [Configure Docker to allow remote access](https://coreos.com/os/docs/latest/customizing-docker.html)
+ * [Measuring memory usage in Linux](http://elinux.org/Runtime_Memory_Measurement)
+  * [How is memory usage reported in Linux?](http://serverfault.com/questions/48582/how-is-memory-usage-reported-in-linux): virtual size, resident size & shared size.
+  * http://stackoverflow.com/questions/131303/how-to-measure-actual-memory-usage-of-an-application-or-process
+  * http://unix.stackexchange.com/questions/34795/correctly-determining-memory-usage-in-linux
