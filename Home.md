@@ -12,3 +12,4 @@ In this __performance-testing__ project we will try to analyse how well the Dock
   * [How is memory usage reported in Linux?](http://serverfault.com/questions/48582/how-is-memory-usage-reported-in-linux): virtual size (VIRT), resident size (RSS) & shared size (SHR).
   * [Why ps is "wrong"?](http://stackoverflow.com/questions/131303/how-to-measure-actual-memory-usage-of-an-application-or-process)
   * [Correctly determining memory usage in Linux](http://unix.stackexchange.com/questions/34795/correctly-determining-memory-usage-in-linux)
+* [CPU usage as percentage in Docker](http://stackoverflow.com/questions/30271942/get-docker-container-cpu-usage-as-percentage)
