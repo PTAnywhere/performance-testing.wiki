@@ -10,5 +10,5 @@ In this __performance-testing__ project we will try to analyse how well the Dock
  * [Configure Docker to allow remote access](https://coreos.com/os/docs/latest/customizing-docker.html)
  * [Measuring memory usage in Linux](http://elinux.org/Runtime_Memory_Measurement)
   * [How is memory usage reported in Linux?](http://serverfault.com/questions/48582/how-is-memory-usage-reported-in-linux): virtual size, resident size & shared size.
-  * http://stackoverflow.com/questions/131303/how-to-measure-actual-memory-usage-of-an-application-or-process
+  * [Why ps is "wrong"](http://stackoverflow.com/questions/131303/how-to-measure-actual-memory-usage-of-an-application-or-process)
   * http://unix.stackexchange.com/questions/34795/correctly-determining-memory-usage-in-linux
