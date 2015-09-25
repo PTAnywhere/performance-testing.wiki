@@ -8,7 +8,7 @@ About the [Docker remote API](https://docs.docker.com/reference/api/docker_remot
   * [Configure Docker to allow remote access](https://coreos.com/os/docs/latest/customizing-docker.html)
   * [Alternative configuration](https://docs.docker.com/articles/configuring/) (or check this _/usr/lib/systemd/system/docker.service_)
 
-About how to take measures about Docker:
+How to __take measures__ in/about Docker?
  * The [stats command](https://docs.docker.com/reference/api/docker_remote_api_v1.19/#get-container-stats-based-on-resource-usage) might be particularly useful.
  * [Browser benchmarking which could be used as reference](http://www.xataka.com/aplicaciones/asi-esta-la-lucha-por-ser-el-navegador-mas-rapido-y-ligero-en-tu-escritorio)
  * [Monitoring alternatives for Docker](http://rancher.com/comparing-monitoring-options-for-docker-deployments/)
