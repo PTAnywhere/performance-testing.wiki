@@ -14,11 +14,6 @@ How to __take measures__ in/about Docker?
  * [Monitoring alternatives for Docker](http://rancher.com/comparing-monitoring-options-for-docker-deployments/)
  * Networking
   * [On the delay added by Docker in networking](http://stackoverflow.com/questions/21889053/what-is-the-runtime-performance-cost-of-a-docker-container)
- * Memory
-  * [Measuring memory usage in Linux](http://elinux.org/Runtime_Memory_Measurement)
-  * [How is memory usage reported in Linux?](http://serverfault.com/questions/48582/how-is-memory-usage-reported-in-linux): virtual size (VIRT), resident size (RSS) & shared size (SHR).
-  * [Why ps is "wrong"?](http://stackoverflow.com/questions/131303/how-to-measure-actual-memory-usage-of-an-application-or-process)
-  * [Correctly determining memory usage in Linux](http://unix.stackexchange.com/questions/34795/correctly-determining-memory-usage-in-linux)
- * CPU
-  * [CPU usage as percentage in Docker](http://stackoverflow.com/questions/30271942/get-docker-container-cpu-usage-as-percentage)
+ * [Memory](https://github.com/PTAnywhere/performance-testing/issues/4)
  * [Disk](https://github.com/PTAnywhere/performance-testing/issues/2)
+ * [CPU](https://github.com/PTAnywhere/performance-testing/issues/9)
