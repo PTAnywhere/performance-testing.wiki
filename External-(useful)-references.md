@@ -1,11 +1,3 @@
-This project analyses how well the Docker-based Packet Tracer solution proposed in [PTAnywhere](https://github.com/PTAnywhere) can scale.
-
-# Results
-
-The results will be published in [this website](http://ptanywhere.github.io/performance-testing/).
-It will be updated as soon as we obtain new results.
-
-# External (useful) references
 About the [Docker remote API](https://docs.docker.com/reference/api/docker_remote_api/):
   * [Python library](https://github.com/docker/docker-py)
   * [Configure Docker to allow remote access](https://coreos.com/os/docs/latest/customizing-docker.html)
