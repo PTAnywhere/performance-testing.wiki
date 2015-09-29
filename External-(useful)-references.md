@@ -4,6 +4,7 @@ About the [Docker remote API](https://docs.docker.com/reference/api/docker_remot
   * [Alternative configuration](https://docs.docker.com/articles/configuring/) (or check this _/usr/lib/systemd/system/docker.service_)
 
 How to __take measures__ in/about Docker?
+ * [Runtime metrics (by Docker)](https://docs.docker.com/articles/runmetrics/)
  * The [stats command](https://docs.docker.com/reference/api/docker_remote_api_v1.19/#get-container-stats-based-on-resource-usage) might be particularly useful.
  * [Stats can be cpu intensive for monitoring](http://blog.scalingo.com/post/117535770018/docker-containers-monitoring) (an ongoing monitoring solution: [Adarock](https://github.com/Scalingo/acadock-monitoring))
  * [Browser benchmarking which could be used as reference](http://www.xataka.com/aplicaciones/asi-esta-la-lucha-por-ser-el-navegador-mas-rapido-y-ligero-en-tu-escritorio)
