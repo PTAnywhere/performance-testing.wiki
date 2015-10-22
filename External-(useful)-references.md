@@ -1,3 +1,5 @@
+ * [Dockerfile optimization](http://blog.tutum.co/2014/10/22/how-to-optimize-your-dockerfile/)
+
 About the [Docker remote API](https://docs.docker.com/reference/api/docker_remote_api/):
   * [Python library](https://github.com/docker/docker-py)
   * [Configure Docker to allow remote access](https://coreos.com/os/docs/latest/customizing-docker.html)
